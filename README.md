@@ -1,5 +1,11 @@
 # Snapkey
 
+## ⚡ One-line install
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/RobbieUK1/snapkey/main/install.sh | bash
+```
+
 An Omarchy shell plugin for assigning keys to Omarchy's screenshot actions.
 No bar icon: open it from the apps menu.
 
